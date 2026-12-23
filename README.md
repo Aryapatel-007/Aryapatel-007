@@ -13,21 +13,26 @@ Co-founder of **Aakar**, a five-person software startup in Ahmedabad.
 ### [Argus](https://github.com/Aryapatel-007/argus): multi-agent web monitor
 Watches the pages you care about, works out what really changed, and drafts a message that is never sent until you approve it.
 It re-plans while running, picks a model for each step around one GPU's memory, and resumes after a crash without repeating work.
+
 `Python` `Ollama` `MCP` `SQLite`
 
 ### [Caveman Code](https://github.com/Aryapatel-007/caveman-code): local AI coding agent for VS Code
 Several local models propose an edit. Each one is compiled in a copy of your project, and your own compiler picks the winner.
 Nothing touches your files until you review the diff.
+
 `TypeScript` `VS Code API` `Ollama`
 
 ### [Twine](https://github.com/Yagnik-Trivedi/dating-agent): AI dating agent
 Team entry for the Nebius x NVIDIA Global AI Hackathon.
-Your agent has the first conversation with a match in your own voice, then tells you with quotes whether it is worth your time. [Live demo](https://twine-ai.vercel.app)
+Your agent has the first conversation with a match in your own voice, then tells you with quotes whether it is worth your time.
+[Live demo](https://twine-ai.vercel.app)
+
 `JavaScript` `NVIDIA Nemotron` `Embeddings` `Knowledge graph`
 
 ### [Forge ERP](https://github.com/Aryapatel-007/forge-erp): ERP for machine builders
 Follows a pharmaceutical machine order from quotation to dispatch and service, with Indian GST.
 The app's database role can only add to the ledgers, so nothing can rewrite the books.
+
 `MongoDB` `Express` `React` `Node.js`
 
 ## Open source
