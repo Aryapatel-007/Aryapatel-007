@@ -1,54 +1,53 @@
-### Hi, I'm Arya 👋
+# Hi, I'm Arya
 
-I build software that keeps working when the network doesn't: **local-first AI tools**
-that run on your own GPU, **offline-first ERP and POS systems** running in real restaurants
-and factories, and fixes that ship in **open-source projects** used by millions.
+Computer Science student at Ahmedabad University (2024 to 2028).
+I build AI agents that run on local models, and business software that keeps working without the internet.
+Co-founder of **Aakar**, a five-person software startup in Ahmedabad.
 
-🌐 **[aryapatel-dev.vercel.app](https://aryapatel-dev.vercel.app)**
+[Portfolio](https://aryapatel-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arya-patel-513262396)
 
----
+> Open to AI / ML and software engineering internships for summer 2027.
 
-#### 🔭 What I'm building
+## Main projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Argus](https://github.com/Aryapatel-007/argus)** | Watches the pages you care about, works out what really changed, and drafts messages that never leave your machine until you approve them. Re-plans at run time, picks models around one GPU's VRAM, resumes after a crash. | Python · Ollama · SQLite · MCP |
-| **[Caveman Code](https://github.com/Aryapatel-007/caveman-code)** | A local AI coding agent for VS Code. Several models propose edits, each is compiled in a shadow workspace, and your own toolchain picks the winner. | TypeScript · VS Code · Ollama |
-| **[Three O'Clock ERP](https://github.com/Aryapatel-007/three-o-clock-erp)** | Restaurant ERP running on a box inside the café, so billing and KOTs never wait on the internet. Syncs both ways with the cloud. | MERN |
-| **[Forge ERP](https://github.com/Aryapatel-007/forge-erp)** | ERP for a build-to-order pharma machine manufacturer, with GST. The ledgers are append-only at the database-role level. | MERN |
-| **[BugLens](https://github.com/Aryapatel-007/BugLens)** | Write a bug in one line and get a full report. Diff a live page against its Figma design. | Next.js · Playwright |
-| **[Resume Tailor](https://github.com/Aryapatel-007/TailorResume)** | Tailors one master resume to any job without inventing skills or dropping metrics. | Electron · LangGraph |
+### [Argus](https://github.com/Aryapatel-007/argus): multi-agent web monitor
+Watches the pages you care about, works out what really changed, and drafts a message that is never sent until you approve it.
+It re-plans while running, picks a model for each step around one GPU's memory, and resumes after a crash without repeating work.
+`Python` `Ollama` `MCP` `SQLite`
 
-#### 🌱 Open source, merged
+### [Caveman Code](https://github.com/Aryapatel-007/caveman-code): local AI coding agent for VS Code
+Several local models propose an edit. Each one is compiled in a copy of your project, and your own compiler picks the winner.
+Nothing touches your files until you review the diff.
+`TypeScript` `VS Code API` `Ollama`
 
-[**sympy**](https://github.com/sympy/sympy/pull/30905) ·
-[**pydantic-ai**](https://github.com/pydantic/pydantic-ai/pull/12126) ·
-[**axios** ×2](https://github.com/axios/axios/pull/11429) ·
-[**rollup**](https://github.com/rollup/rollup/pull/6638) ·
-[**koa**](https://github.com/koajs/koa/pull/2039) ·
-[**poetry**](https://github.com/python-poetry/poetry/pull/11213) ·
-[**marked**](https://github.com/markedjs/marked/pull/4192)
+### [Twine](https://github.com/Yagnik-Trivedi/dating-agent): AI dating agent
+Team entry for the Nebius x NVIDIA Global AI Hackathon.
+Your agent has the first conversation with a match in your own voice, then tells you with quotes whether it is worth your time. [Live demo](https://twine-ai.vercel.app)
+`JavaScript` `NVIDIA Nemotron` `Embeddings` `Knowledge graph`
 
-#### 🛠️ Tools I use
+### [Forge ERP](https://github.com/Aryapatel-007/forge-erp): ERP for machine builders
+Follows a pharmaceutical machine order from quotation to dispatch and service, with Indian GST.
+The app's database role can only add to the ledgers, so nothing can rewrite the books.
+`MongoDB` `Express` `React` `Node.js`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+## Open source
 
-#### 🧭 How I build
+**12 merged pull requests in 10 projects.** Credited in the JupyterLab 4.7.0 and pydantic-ai v2.65.0 release notes.
 
-- **Verify, don't trust.** Model output passes through compilers, validators and tests before anyone sees it.
-- **Local-first.** Your data stays on your machine, and the café's billing works when the WiFi doesn't.
-- **Safe by structure.** Approval gates, append-only ledgers and crash-safe checkpoints are part of the design, not reminders in a doc.
+| Project | What I changed |
+| --- | --- |
+| [scikit-hep/uproot](https://github.com/scikit-hep/uproot/pull/1852) | Write 64-bit integer histograms as TH1L, TH2L and TH3L |
+| [scikit-hep/uproot](https://github.com/scikit-hep/uproot/pull/1845) | Write histogram axes that have no edges attribute |
+| [jupyterlab](https://github.com/jupyterlab/jupyterlab/pull/20749) | Fix Python highlighting and folding of match guards and annotated `*args` |
+| [pydantic-ai](https://github.com/pydantic/pydantic-ai/pull/12126) | Keep `*args` and `**kwargs` docstring descriptions on tool parameters |
+| [sympy](https://github.com/sympy/sympy/pull/30905) | Correct fraction output in the Python code printer |
+| Documentation | axios ([1](https://github.com/axios/axios/pull/11429), [2](https://github.com/axios/axios/pull/11430)), [Rollup](https://github.com/rollup/rollup/pull/6638), [Koa](https://github.com/koajs/koa/pull/2039), [undici](https://github.com/nodejs/undici/pull/6172), [Poetry](https://github.com/python-poetry/poetry/pull/11213), [marked](https://github.com/markedjs/marked/pull/4192) |
+
+## What I work with
+
+| | |
+| --- | --- |
+| **AI and ML** | LangGraph, LangChain, MCP, RAG, LoRA fine-tuning, Ollama, Hugging Face, PyTorch |
+| **Languages** | Python, TypeScript, Kotlin, Java, C++ |
+| **Full stack** | React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Firebase |
+| **Tools** | Docker, GitHub Actions, Playwright, Electron |
